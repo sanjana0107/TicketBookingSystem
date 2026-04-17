@@ -8,9 +8,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.Mvc", "
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{5854FF58-B8C5-05C6-5BF2-ACE42193F22B}"
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TicketBookingSystemTripService", "TicketBookingSystemTripService", "{302663FD-E02D-106C-D4FC-99A0F6621AB3}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.TripService", "Services\TicketBookingSystemTripService\TicketBookingSystem.TripService.csproj", "{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.TripService", "Services\TicketBookingSystem.TripService\TicketBookingSystem.TripService.csproj", "{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.InventoryService", "Services\TicketBookingSystem.InventoryService\TicketBookingSystem.InventoryService.csproj", "{B27FC559-0B48-020C-9852-0352233612A1}"
 EndProject
@@ -71,8 +69,7 @@ Global
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
-		{302663FD-E02D-106C-D4FC-99A0F6621AB3} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
-		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE} = {302663FD-E02D-106C-D4FC-99A0F6621AB3}
+		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
 		{B27FC559-0B48-020C-9852-0352233612A1} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
 		{29CC6239-AE3D-1EEC-118A-5F98DB59FC85} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
 		{8EE1CF51-2256-9855-83C8-AF5879F5F53E} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
