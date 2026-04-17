@@ -1,0 +1,6 @@
+@TicketBookingService.TripService_HostAddress = http://localhost:5027
+
+GET {{TicketBookingService.TripService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+@TicketBookingSystem.InventoryService_HostAddress = http://localhost:5234
+
+GET {{TicketBookingSystem.InventoryService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

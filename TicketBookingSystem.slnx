@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Services/">
+    <Project Path="Services/TicketBookingService.PaymentService/TicketBookingSystem.PaymentService.csproj" Id="85dbab47-4259-4746-a7af-2dc9b207d64e" />
+    <Project Path="Services/TicketBookingService.QRCodeService/TicketBookingSystem.QRCodeService.csproj" Id="0e3bb9a2-8dc0-482f-a74b-6fae792c041f" />
+    <Project Path="Services/TicketBookingService.TripService/TicketBookingSystem.TripService.csproj" Id="a156c8ce-25c0-46bf-b912-8362eb602f69" />
+    <Project Path="Services/TicketBookingSystem.AuthService/TicketBookingSystem.AuthService.csproj" Id="61c1f598-f7f4-4b1c-8f84-6b58692f8be3" />
+    <Project Path="Services/TicketBookingSystem.BookingService/TicketBookingSystem.BookingService.csproj" Id="6fa3dac1-b0ec-4dc4-93d5-bcdaef46e7bd" />
+    <Project Path="Services/TicketBookingSystem.CruiseService/TicketBookingSystem.CruiseService.csproj" Id="0e970f55-fcf2-4679-8869-7c8615cabb03" />
+    <Project Path="Services/TicketBookingSystem.InventoryService/TicketBookingSystem.InventoryService.csproj" Id="87200b62-70e7-4cb8-86d9-ea2751b53997" />
+  </Folder>
+  <Project Path="TicketBookingSystem.Gateway/TicketBookingSystem.Gateway.csproj" Id="c316d17b-7c9d-40a0-98d5-93d7c487c402" />
+  <Project Path="TicketBookingSystem.Mvc/TicketBookingSystem.Mvc.csproj" />
+</Solution>

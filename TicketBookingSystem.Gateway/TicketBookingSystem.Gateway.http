@@ -1,0 +1,6 @@
+@TicketBookingSystem.Gateway_HostAddress = http://localhost:5145
+
+GET {{TicketBookingSystem.Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
