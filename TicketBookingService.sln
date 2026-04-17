@@ -1,0 +1,86 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.Gateway", "TicketBookingSystem.Gateway\TicketBookingSystem.Gateway.csproj", "{117B294F-128B-EE88-4DFC-CE273B42BF76}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.Mvc", "TicketBookingSystem.Mvc\TicketBookingSystem.Mvc.csproj", "{4B149535-2A92-7CEB-CF89-CB86083C5A8D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{5854FF58-B8C5-05C6-5BF2-ACE42193F22B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "TicketBookingSystemTripService", "TicketBookingSystemTripService", "{302663FD-E02D-106C-D4FC-99A0F6621AB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.TripService", "Services\TicketBookingSystemTripService\TicketBookingSystem.TripService.csproj", "{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.InventoryService", "Services\TicketBookingSystem.InventoryService\TicketBookingSystem.InventoryService.csproj", "{B27FC559-0B48-020C-9852-0352233612A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.AuthService", "Services\TicketBookingSystem.AuthService\TicketBookingSystem.AuthService.csproj", "{29CC6239-AE3D-1EEC-118A-5F98DB59FC85}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.BookingService", "Services\TicketBookingSystem.BookingService\TicketBookingSystem.BookingService.csproj", "{8EE1CF51-2256-9855-83C8-AF5879F5F53E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.CruiseService", "Services\TicketBookingSystem.CruiseService\TicketBookingSystem.CruiseService.csproj", "{48C9FCCD-034F-A135-8A25-0CFA50CCC2C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.PaymentService", "Services\TicketBookingSystem.PaymentService\TicketBookingSystem.PaymentService.csproj", "{451C4473-3E3F-362E-B0C8-98D11977944D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketBookingSystem.QRCodeService", "Services\TicketBookingSystem.QRCodeService\TicketBookingSystem.QRCodeService.csproj", "{A02C2A12-82E5-1BF3-D873-E0998D5C0D10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{117B294F-128B-EE88-4DFC-CE273B42BF76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{117B294F-128B-EE88-4DFC-CE273B42BF76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{117B294F-128B-EE88-4DFC-CE273B42BF76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{117B294F-128B-EE88-4DFC-CE273B42BF76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B149535-2A92-7CEB-CF89-CB86083C5A8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B149535-2A92-7CEB-CF89-CB86083C5A8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B149535-2A92-7CEB-CF89-CB86083C5A8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B149535-2A92-7CEB-CF89-CB86083C5A8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B27FC559-0B48-020C-9852-0352233612A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B27FC559-0B48-020C-9852-0352233612A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B27FC559-0B48-020C-9852-0352233612A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B27FC559-0B48-020C-9852-0352233612A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29CC6239-AE3D-1EEC-118A-5F98DB59FC85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29CC6239-AE3D-1EEC-118A-5F98DB59FC85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29CC6239-AE3D-1EEC-118A-5F98DB59FC85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29CC6239-AE3D-1EEC-118A-5F98DB59FC85}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EE1CF51-2256-9855-83C8-AF5879F5F53E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EE1CF51-2256-9855-83C8-AF5879F5F53E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EE1CF51-2256-9855-83C8-AF5879F5F53E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EE1CF51-2256-9855-83C8-AF5879F5F53E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48C9FCCD-034F-A135-8A25-0CFA50CCC2C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48C9FCCD-034F-A135-8A25-0CFA50CCC2C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48C9FCCD-034F-A135-8A25-0CFA50CCC2C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48C9FCCD-034F-A135-8A25-0CFA50CCC2C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{451C4473-3E3F-362E-B0C8-98D11977944D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{451C4473-3E3F-362E-B0C8-98D11977944D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{451C4473-3E3F-362E-B0C8-98D11977944D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{451C4473-3E3F-362E-B0C8-98D11977944D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A02C2A12-82E5-1BF3-D873-E0998D5C0D10}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A02C2A12-82E5-1BF3-D873-E0998D5C0D10}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A02C2A12-82E5-1BF3-D873-E0998D5C0D10}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A02C2A12-82E5-1BF3-D873-E0998D5C0D10}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{302663FD-E02D-106C-D4FC-99A0F6621AB3} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{BB05DCE2-5E9E-5351-82C5-90A0C998D6DE} = {302663FD-E02D-106C-D4FC-99A0F6621AB3}
+		{B27FC559-0B48-020C-9852-0352233612A1} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{29CC6239-AE3D-1EEC-118A-5F98DB59FC85} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{8EE1CF51-2256-9855-83C8-AF5879F5F53E} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{48C9FCCD-034F-A135-8A25-0CFA50CCC2C5} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{451C4473-3E3F-362E-B0C8-98D11977944D} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+		{A02C2A12-82E5-1BF3-D873-E0998D5C0D10} = {5854FF58-B8C5-05C6-5BF2-ACE42193F22B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A957922B-5C94-4924-8FBA-2B2AC8C39D84}
+	EndGlobalSection
+EndGlobal
