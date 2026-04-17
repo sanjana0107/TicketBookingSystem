@@ -7,15 +7,17 @@ WORKDIR /app
 EXPOSE 8080
 EXPOSE 8081
 
+ENV ASPNETCORE_URLS=http://+:8080
+ENV ASPNETCORE_ENVIRONMENT=Development
 
 # This stage is used to build the service project
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["Services/TicketBookingSystem.AuthService/TicketBookingSystem.AuthService.csproj", "Services/TicketBookingSystem.AuthService/"]
-RUN dotnet restore "./Services/TicketBookingSystem.AuthService/TicketBookingSystem.AuthService.csproj"
+COPY ["TicketBookingSystem.AuthService.csproj", "./"]
+RUN dotnet restore "./TicketBookingSystem.AuthService.csproj"
 COPY . .
-WORKDIR "/src/Services/TicketBookingSystem.AuthService"
+WORKDIR "/src/"
 RUN dotnet build "./TicketBookingSystem.AuthService.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
 # This stage is used to publish the service project to be copied to the final stage
